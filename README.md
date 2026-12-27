@@ -22,7 +22,7 @@
 | **[pdd-ai-kefu](https://github.com/yid83136-design/pdd-ai-kefu)** | 拼多多 AI 客服助手：Chrome MV3 扩展实时监听买家消息 + Flask 后端调用 DeepSeek 24h 秒回，内置 25+ 电商场景话术体系 | `Python` `Flask` `Chrome MV3` `DeepSeek` |
 | **[deepseek-token-monitor](https://github.com/yid83136-design/deepseek-token-monitor)** | DeepSeek × Claude Code 桌面托盘监控助手：实时统计 Token 消耗、Prompt Cache 命中健康度、余额预警与安全一键诊断修复 | `Electron` `Node.js` `Proxy` `Tray UI` |
 | **[money-printer-turbo](https://github.com/yid83136-design/money-printer-turbo)** | 全自动短视频生成流水线（个人部署版）：文案生成 → 高清素材匹配 → 配音合成 → 字幕对齐 → 一键渲染出片 | `Python` `FastAPI` `Streamlit` `FFmpeg` |
-| **[skill-collection](https://github.com/yid83136-design/skill-collection)** | 18 项模块化 AI 编码、上下文工程与学术研究技能库（含 Nature 论文润色、上下文与智能体驾驭、AI 前沿雷达、KV 缓存压缩、反 AI 塑料感 UI、登录态浏览器桥接与 ESP32 实时架构，支持 CI 自动索引） | `Agent Skills` `YAML` `GitHub Actions` |
+| **[skill-collection](https://github.com/yid83136-design/skill-collection)** | 21 项跨学科模块化 AI 技能库（覆盖 Nature 论文润色、上下文与智能体驾驭、Local-First 高性能系统、多阶段安全审计、OSINT 情报与循证决策、KV 缓存压缩、反 AI 塑料感 UI 与 ESP32 实时架构，支持 CI 自动索引） | `Agent Skills` `YAML` `GitHub Actions` |
 
 #### 🌌 Creative WebGL & Serverless Frontends
 | Project | Live Demo | Highlights |
